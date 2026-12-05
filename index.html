@@ -545,20 +545,8 @@
 
         /* ─── THE FINALS FRANCE lockup ───────────────────────── */
         .tffr-lockup {
-            aspect-ratio: 16 / 10;
-            display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3.2cqw;
-            background:
-                radial-gradient(120% 90% at 0% 100%, rgba(47,92,200,.28), transparent 55%),
-                radial-gradient(120% 90% at 100% 0%, rgba(200,48,48,.26), transparent 55%),
-                var(--bg2);
-            border: 1px solid var(--border);
-            position: relative;
-            container-type: inline-size;
-        }
-        .tffr-lockup::after {
-            content: ''; position: absolute; right: -6%; bottom: -18%; width: 62%; aspect-ratio: 1;
-            background: url("Media/TFFR_logo.png") center / contain no-repeat;
-            opacity: .05; pointer-events: none;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            gap: 22px; padding: 28px 0;
         }
         .tffr-mark {
             font-family: 'Saira Condensed', var(--f-sans);
@@ -570,16 +558,15 @@
         .tffr-mark img { height: .7em; width: auto; display: inline-block; transform: translateY(-.02em); }
         .media-wrap:hover .tffr-mark { transform: scale(1.03); }
         .media-wrap .tffr-anim {
-            width: 27%; max-width: 180px; height: auto; position: relative; z-index: 1;
-            border-radius: 6px; box-shadow: 0 18px 50px rgba(0,0,0,.45);
+            width: 42%; max-width: 230px; height: auto;
         }
         .tffr-word {
-            position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center;
+            display: flex; flex-direction: column; align-items: flex-start;
             font-family: 'Saira Condensed', var(--f-sans); text-transform: uppercase; color: #f2f1ec;
             line-height: .9; white-space: nowrap;
         }
-        .tffr-word-main { font-weight: 800; font-style: normal; font-size: 8.4cqw; letter-spacing: .005em; }
-        .tffr-word-sub  { font-weight: 700; font-style: italic; font-size: 4.6cqw; letter-spacing: .14em; margin-top: .35cqw; }
+        .tffr-word-main { font-weight: 800; font-style: normal; font-size: clamp(40px, 4.6vw, 64px); letter-spacing: .005em; }
+        .tffr-word-sub  { font-weight: 700; font-style: italic; font-size: clamp(22px, 2.5vw, 35px); letter-spacing: .1em; margin-top: 2px; }
         .project-note {
             font-family: var(--f-mono); font-size: 10px; letter-spacing: .08em;
             color: var(--muted); margin-top: -4px; margin-bottom: 18px; font-style: italic;
